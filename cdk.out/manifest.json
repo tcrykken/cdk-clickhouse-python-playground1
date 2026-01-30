@@ -18,7 +18,7 @@
         "validateOnSynth": false,
         "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-deploy-role-${AWS::AccountId}-${AWS::Region}",
         "cloudFormationExecutionRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-cfn-exec-role-${AWS::AccountId}-${AWS::Region}",
-        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/176b2cd48ba1cb60154caf2821f6e3b34ec0cdf3c6361d90ceb9a2bff0e6d78b.json",
+        "stackTemplateAssetObjectUrl": "s3://cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}/919197b13d87888b5e645854fc317a15f9809b216b3ef9a8983e874d63154650.json",
         "requiresBootstrapStackVersion": 6,
         "bootstrapStackVersionSsmParameter": "/cdk-bootstrap/hnb659fds/version",
         "additionalDependencies": [
@@ -88,6 +88,42 @@
             "data": "stack1VpcpublicSubnet2DefaultRoute1CDB4BE6"
           }
         ],
+        "/CloudStack/stack1-Vpc/privateSubnet1/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet1SubnetD14F5763"
+          }
+        ],
+        "/CloudStack/stack1-Vpc/privateSubnet1/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet1RouteTable55F1FA1B"
+          }
+        ],
+        "/CloudStack/stack1-Vpc/privateSubnet1/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet1RouteTableAssociation2BD17CB4"
+          }
+        ],
+        "/CloudStack/stack1-Vpc/privateSubnet2/Subnet": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet2SubnetD89559CD"
+          }
+        ],
+        "/CloudStack/stack1-Vpc/privateSubnet2/RouteTable": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet2RouteTableD2300FEB"
+          }
+        ],
+        "/CloudStack/stack1-Vpc/privateSubnet2/RouteTableAssociation": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "stack1VpcprivateSubnet2RouteTableAssociationBB2D4D06"
+          }
+        ],
         "/CloudStack/stack1-Vpc/IGW": [
           {
             "type": "aws:cdk:logicalId",
@@ -98,6 +134,84 @@
           {
             "type": "aws:cdk:logicalId",
             "data": "stack1VpcVPCGW50571D02"
+          }
+        ],
+        "/CloudStack/lambda-sg/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdasg93781054"
+          }
+        ],
+        "/CloudStack/lambda-role/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaroleDFE21467"
+          }
+        ],
+        "/CloudStack/api-lambda/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "apilambda052863DD"
+          }
+        ],
+        "/CloudStack/lambda-api/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapi893CD94E"
+          }
+        ],
+        "/CloudStack/lambda-api/DefaultStage/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiDefaultStageEA77AE1E"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--health/ApiLambdaIntegration/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGEThealthApiLambdaIntegration268F1792"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--health/ApiLambdaIntegration-Permission": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGEThealthApiLambdaIntegrationPermission9E739E09"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--health/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGEThealthD854FB22"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--status/ApiLambdaIntegration-Permission": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGETstatusApiLambdaIntegrationPermissionF7A60A61"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--status/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGETstatusF76F6FBC"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--run-job/ApiLambdaIntegration-Permission": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGETrunjobApiLambdaIntegrationPermissionC0A13FA1"
+          }
+        ],
+        "/CloudStack/lambda-api/GET--run-job/Resource": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "lambdaapiGETrunjob55F518CB"
+          }
+        ],
+        "/CloudStack/ApiUrl": [
+          {
+            "type": "aws:cdk:logicalId",
+            "data": "ApiUrl"
           }
         ],
         "/CloudStack/CDKMetadata/Default": [

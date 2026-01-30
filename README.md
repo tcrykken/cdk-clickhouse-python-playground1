@@ -7,6 +7,12 @@ VPC ... Clickhouse? or mySQL?
 ```
 
 ## Setup
+``` bash
+# to allow pathing import of path in api_lambda to handler.  I think
+npm install --save-dev @types/node
+npx tsc --noEmit
+
+```
 
 ### Prerequisites
 ?
@@ -15,6 +21,9 @@ VPC ... Clickhouse? or mySQL?
 ``` bash
 # AWS CDK and constructs dependencies
 npm install aws-cdk-lib constructs
+
+# set up the HTTP API Gateway
+npm install @aws-cdk/aws-apigatewayv2-alpha @aws-cdk/aws-apigatewayv2-integrations-alpha
 ```
 
 ### Deployment
@@ -38,6 +47,14 @@ cdk bootstrap
 
 # deploy
 cdk deploy CloudStack
+
+# get API URL from bash output
+aws cloudformation describe-stacks --stack-name CloudStack --query "Stacks[0].Outputs"
+
+# test routes
+curl https://<api-id>.execute-api.<region>.amazonaws.com/health
+curl https://<api-id>.execute-api.<region>.amazonaws.com/status
+curl https://<api-id>.execute-api.<region>.amazonaws.com/run-job
 ```
 
 ### Clean-up

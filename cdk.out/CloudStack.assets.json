@@ -1,16 +1,30 @@
 {
   "version": "48.0.0",
   "files": {
-    "176b2cd48ba1cb60154caf2821f6e3b34ec0cdf3c6361d90ceb9a2bff0e6d78b": {
+    "9ff208f65bad6a86c5c334b56992e567c1e9dab0551687ea4f0b40a5fd1fa3c3": {
+      "displayName": "api-lambda/Code",
+      "source": {
+        "path": "asset.9ff208f65bad6a86c5c334b56992e567c1e9dab0551687ea4f0b40a5fd1fa3c3",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-9d6e4849": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "9ff208f65bad6a86c5c334b56992e567c1e9dab0551687ea4f0b40a5fd1fa3c3.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "919197b13d87888b5e645854fc317a15f9809b216b3ef9a8983e874d63154650": {
       "displayName": "CloudStack Template",
       "source": {
         "path": "CloudStack.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-04629ab4": {
+        "current_account-current_region-f3421e41": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "176b2cd48ba1cb60154caf2821f6e3b34ec0cdf3c6361d90ceb9a2bff0e6d78b.json",
+          "objectKey": "919197b13d87888b5e645854fc317a15f9809b216b3ef9a8983e874d63154650.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
